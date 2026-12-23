@@ -13,7 +13,7 @@
   <a href="../../issues/new/choose"><b>Report a bug</b></a>
 </p>
 
-<p align="center"><sub>Paid app for Windows and Linux, closed source. This page is for info, bug reports and feature requests.</sub></p>
+<p align="center"><sub>Paid app for Windows and Linux, not open source yet. This page is for info, bug reports and feature requests.</sub></p>
 
 <img src="images/search.webp" alt="Typing 'cat sleeping on its back on a couch' in MYTHOS, opening that photo and browsing its look-alikes" width="100%">
 
