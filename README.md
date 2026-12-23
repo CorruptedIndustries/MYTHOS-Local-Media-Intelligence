@@ -1,6 +1,8 @@
 <p align="center">
-  <a href="https://store.steampowered.com/app/5449760/?utm_source=github&utm_medium=readme"><img src="images/banner.png" alt="MYTHOS, with Mythy waving" width="100%"></a>
+  <a href="https://store.steampowered.com/app/5449760/?utm_source=github&utm_medium=readme"><img src="images/banner.png" alt="MYTHOS: Local Media Intelligence, with Mythy waving" width="100%"></a>
 </p>
+
+<h1 align="center">MYTHOS: Local Media Intelligence</h1>
 
 <h3 align="center">An image organizer for people with thousands of saved pictures.<br>It looks inside your files, on your own PC.</h3>
 
@@ -12,7 +14,7 @@
 </p>
 
 > [!NOTE]
-> MYTHOS is a paid, closed-source app for Windows and Linux. There is no source code here. This page shows what it does and is the place for bug reports and feature requests.
+> MYTHOS: Local Media Intelligence is a paid, closed-source app for Windows and Linux. There is no source code here. This page shows what it does and is the place for bug reports and feature requests.
 
 <img src="images/search.webp" alt="Typing 'cat sleeping on its back on a couch' in MYTHOS, opening that photo and browsing its look-alikes" width="100%">
 
@@ -84,4 +86,4 @@ Rather not post in public? Write to contact@corruptedindustries.com. For questio
 
 ---
 
-<sub>MYTHOS and Mythy © Corrupted Industries. All rights reserved. Mythy's art is made with image generation. The screenshots show the real app on a demo library; in the short clip, the desktop around the app is recreated. ESP32-S3 pin layout in the clip: Espressif Systems, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</sub>
+<sub>MYTHOS: Local Media Intelligence and Mythy © Corrupted Industries. All rights reserved. Mythy's art is made with image generation. The screenshots show the real app on a demo library; in the short clip, the desktop around the app is recreated. ESP32-S3 pin layout in the clip: Espressif Systems, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</sub>
