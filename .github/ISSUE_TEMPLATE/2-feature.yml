@@ -1,0 +1,19 @@
+name: Feature request
+description: Something you'd like MYTHOS or Mythy to do.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: The job, not only the button. That often leads to a better answer.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How would you like it to work?
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it today?

@@ -1,0 +1,53 @@
+name: Bug report
+description: Something in MYTHOS or Mythy doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Everything you post here is public. Don't add private pictures or file names. To report in private, write to contact@corruptedindustries.com.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be repeated?
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. ...
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Windows 11, Windows 10, Linux, SteamOS]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: MYTHOS version
+      description: Settings, About.
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card
+      placeholder: NVIDIA RTX 3060, 12 GB
+    validations:
+      required: true
+  - type: dropdown
+    id: small
+    attributes:
+      label: Does it also happen with a small test folder?
+      options: ["Yes", "No", "Haven't tried"]
+  - type: textarea
+    id: files
+    attributes:
+      label: Diagnostics and screenshots
+      description: In Settings, use Export diagnostics and drag the .zip in here. It leaves out your catalog and pictures and hides your folder paths. Look through it before you attach it.

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or help
+    url: https://steamcommunity.com/app/5449760/discussions/
+    about: Ask in the Steam discussions.
+  - name: Private report or security problem
+    url: https://corruptedindustries.com/en/mythos/support
+    about: Write by e-mail instead of posting in public.
