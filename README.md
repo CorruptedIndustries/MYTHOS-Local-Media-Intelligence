@@ -43,7 +43,7 @@ Mythy is the assistant. She lives on your desktop, and you ask her in your own w
 - Indexing and search run on your computer and never upload anything.
 - No account, no ads, no analytics, no subscription.
 - Your files stay where they are. MYTHOS catalogs them in place, and edits are saved as new copies.
-- The internet is used only for things you ask for, such as Web Assist, reverse image lookup and optional downloads. The [privacy notice](https://corruptedindustries.com/en/mythos/privacy) lists each one.
+- The internet is used only for things you ask for: the AI models you pick at the first start, Web Assist, reverse image lookup and optional downloads. The [privacy notice](https://corruptedindustries.com/en/mythos/privacy) lists each one.
 
 ## What your PC needs
 
@@ -52,13 +52,15 @@ Mythy is the assistant. She lives on your desktop, and you ask her in your own w
 | **Windows** | Windows 10 22H2, 64-bit | Windows 11 |
 | **Linux** | Ubuntu 22.04, Debian 12, Fedora 36, SteamOS 3 or newer, 64-bit | Ubuntu 24.04, SteamOS 3 or similar |
 | **Memory** | 8 GB | 16 GB |
-| **Graphics** | Any DirectX 11 graphics, Intel included. Indexing then runs on the processor, much slower | NVIDIA with 8 GB. Driver 580 or newer on Windows, 525 or newer on Linux |
-| **Storage** | 29 GB, because the AI models come with it | 35 GB, on an SSD |
+| **Graphics** | Any card, Intel included (DirectX 11 on Windows). Light mode needs no NVIDIA card; the full models are much slower without one | NVIDIA with 8 GB. Driver 580 or newer on Windows, 525 or newer on Linux |
+| **Storage** | 12 GB free on Windows, 16 GB on Linux, with light mode | 35 GB free on Windows, 40 GB on Linux, on an SSD, with the full models |
+
+You choose the AI models at the first start, and they download once: about 2.5 GB for light mode, about 21 GB for the full set.
 
 Network shares, removable drives and libraries over a million files aren't officially supported yet. The interface comes in English, Simplified Chinese, Russian, Spanish, Brazilian Portuguese, German, French and Japanese.
 
 <details>
-<summary><b>The AI models in the install</b></summary>
+<summary><b>The AI models in the full set</b></summary>
 
 | Job | Model | Licence |
 |---|---|---|
@@ -71,7 +73,7 @@ Network shares, removable drives and libraries over a million files aren't offic
 | Ranking | BGE reranker base (BAAI) | MIT |
 | Mythy | Qwen3.5 9B (Qwen) | Apache-2.0 |
 
-You can pick another model for each job in the app. The character-matching model downloads the first time you use it.
+Light mode uses smaller ones. You can pick another model for each job in the app. The character-matching model downloads the first time you use it.
 
 </details>
 
